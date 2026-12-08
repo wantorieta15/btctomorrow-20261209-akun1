@@ -2,7 +2,8 @@ import os
 
 ENTRY = (
     "BTC bounces to $49,500 tomorrow as the FOMC meeting opens and rate-cut "
-    "hopes pull dip buyers back in after the flush to $47,500. "
+    "hopes pull dip buyers back in after the flush to $47,500, reclaiming "
+    "the breakdown level. "
     "Call is dead if BTC closes below $46,000."
 )
 
